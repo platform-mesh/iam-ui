@@ -23,8 +23,7 @@ The platform-mesh iam-ui provides the user interface for managing users and role
 
 ## Releasing
 
-The release is performed automatically through a GitHub Actions Workflow.
-All the released versions will be available through access to GitHub.
+iam-ui is released from [platform-mesh/ui](https://github.com/platform-mesh/ui), where it lives in `apps/iam-ui`. See [Releasing](https://github.com/platform-mesh/ui/blob/main/RELEASING.md) there.
 
 ## Requirements
 
