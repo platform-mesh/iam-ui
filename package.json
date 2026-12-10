@@ -24,7 +24,7 @@
     "postinstall": "husky install .husky",
     "format": "prettier --write --list-different .",
     "check-format": "prettier --check .",
-    "pipeline": "npm run check-format && npm run lint && ACCESS_TOKEN=$PIPER_VAULTCREDENTIAL_ACCESS_TOKEN node node_modules/@openmfp/gha-cache/angular.js"
+    "pipeline": "npm run check-format && npm run lint"
   },
   "engines": {
     "node": ">=24.22.1"
@@ -70,7 +70,6 @@
     "@luigi-project/testing-utilities": "2.29.0",
     "@openmfp/config-prettier": "0.9.5",
     "@openmfp/eslint-config-typescript": "0.7.17",
-    "@openmfp/gha-cache": "0.5.41",
     "@trivago/prettier-plugin-sort-imports": "6.0.3",
     "@types/node": "24.19.2",
     "@vitest/coverage-v8": "5.1.2",
